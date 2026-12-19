@@ -313,6 +313,22 @@ main {
 .caps h4 { margin: 0 0 12px; padding-bottom: 10px; border-bottom: 2px solid var(--ink); font-size: 1.2rem; font-weight: 700; line-height: 1.25; }
 .caps p { max-width: 52ch; }
 
+/* ---------- action: speaking ---------- */
+.el--action .el-icon { background: var(--start); }
+.talk-lede { margin-top: 22px; max-width: 60ch; font-size: 1.1rem; }
+.featured { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(24px, 3.5vw, 44px); margin-top: 36px; }
+.talk { display: flex; flex-direction: column; gap: 14px; padding: 26px 26px 28px; background: var(--card); border: 1.5px solid var(--ink); border-radius: 18px; }
+.talk-host { font-family: var(--hand); font-size: 1.15rem; line-height: 1.2; color: var(--start); }
+.talk h3 { font-size: 1.35rem; }
+.talk .rows { margin: 2px 0 4px; }
+.talk .rows dd { white-space: normal; text-align: right; }
+.talk-proof { position: relative; padding-left: 28px; color: var(--ink-2); }
+.talk-proof::before {
+  content: ""; position: absolute; left: 0; top: 0.2em; width: 18px; height: 18px; border-radius: 50%;
+  background: var(--start) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 13px no-repeat;
+}
+.talk .btn { margin-top: auto; align-self: flex-start; text-align: center; }
+
 /* ---------- subflow: process ---------- */
 .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 40px; counter-reset: step; }
 .steps li { position: relative; padding: 56px 28px 0 0; counter-increment: step; }
@@ -387,6 +403,8 @@ main {
   .branches::before, .rail-run, .branch::before, .branch[aria-selected="true"]::after { display: none; }
   .panel { margin-top: 14px; border-radius: 14px; }
   .demos { grid-template-columns: minmax(0, 1fr); }
+  .featured { grid-template-columns: minmax(0, 1fr); }
+  .talk { padding: 22px 20px 24px; }
   .steps { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .steps li { padding: 0 0 0 56px; min-height: 38px; }
   .steps li::after { left: 18px; right: auto; top: 38px; bottom: -28px; width: 2px; height: auto; }
